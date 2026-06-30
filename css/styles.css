@@ -1,0 +1,136 @@
+:root {
+  --background: #0a0a0a;
+  --foreground: #c0c0c0;
+  --card-bg: #111111;
+  --card-border: #333333;
+  --heading-color: #e0e0e0;
+  --accent-color: #666666;
+  --soft-bg: #1a1a1a;
+  --dark-accent: #999999;
+  --stripe-color: #1c1c1c;
+  --text-muted: rgba(180, 180, 180, 0.4);
+  --glow-shadow: 0 0 20px rgba(255, 255, 255, 0.06);
+  --hover-border: #555555;
+  --selection-bg: #333333;
+  --selection-color: #e0e0e0;
+  --brand-red: #ff1a1a;
+}
+
+body {
+    background-color: var(--background);
+    color: var(--foreground);
+    font-family: 'Quicksand', sans-serif;
+    font-size: 13px;
+    padding: 20px;
+    margin: 0;
+    overflow-x: hidden;
+    cursor: url('data:image/svg+xml;utf8,<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 3L11 20L14 14L20 11L5 3Z" fill="%23ff1a1a" stroke="black" stroke-width="1.5" stroke-linejoin="round"/></svg>') 5 3, auto;
+}
+
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--background); 
+}
+ 
+::-webkit-scrollbar-thumb {
+    background: var(--card-border); 
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--hover-border); 
+}
+
+h2 {
+    font-family: 'Cinzel', serif;
+    color: var(--heading-color);
+    font-size: 18px;
+    font-weight: 700;
+    margin-top: 0;
+    margin-bottom: 25px;
+    border-bottom: 1px solid var(--card-border);
+    padding-bottom: 12px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    text-shadow: var(--glow-shadow);
+}
+
+.container {
+    background-color: var(--card-bg);
+    border: 1px solid var(--card-border);
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.5);
+}
+
+.form-group {
+    margin-bottom: 16px;
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    margin-bottom: 6px;
+    font-weight: 600;
+    color: var(--dark-accent);
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-family: 'Electrolize', sans-serif;
+}
+
+input[type="text"] {
+    background-color: var(--soft-bg);
+    border: 1px solid var(--card-border);
+    color: var(--heading-color);
+    padding: 8px 12px;
+    border-radius: 4px;
+    font-size: 13px;
+    font-family: 'Quicksand', sans-serif;
+    outline: none;
+    transition: all 0.3s ease;
+    box-shadow: inset 0 2px 4px rgba(0,0,0,0.2);
+}
+
+input[type="text"]:focus {
+    border-color: var(--hover-border);
+    box-shadow: inset 0 2px 4px rgba(0,0,0,0.2), var(--glow-shadow);
+}
+
+::selection {
+    background: var(--selection-bg);
+    color: var(--selection-color);
+}
+
+.primary-btn {
+    background-color: transparent;
+    color: var(--brand-red);
+    border: 1px solid var(--brand-red);
+    padding: 12px 15px;
+    border-radius: 4px;
+    cursor: url('data:image/svg+xml;utf8,<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 2v6m0 8v6m-8-10h6m8 0h6" stroke="%23ff1a1a" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="12" r="3" fill="%23ff1a1a"/></svg>') 12 12, pointer;
+    font-weight: 600;
+    font-size: 14px;
+    font-family: 'Electrolize', sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    width: 100%;
+    margin-top: 25px;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.primary-btn:hover {
+    background-color: rgba(255, 26, 26, 0.1);
+    box-shadow: 0 0 15px rgba(255, 26, 26, 0.3);
+    text-shadow: 0 0 8px rgba(255, 26, 26, 0.5);
+}
+
+.primary-btn:active {
+    background-color: rgba(255, 26, 26, 0.2);
+    transform: translateY(1px);
+}
